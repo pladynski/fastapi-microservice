@@ -143,3 +143,6 @@ venv
 .vscode
 .idea
 
+
+# Graftcode Gateway binaries extracted at startup
+.graftcode/
